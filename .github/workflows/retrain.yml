@@ -8,23 +8,24 @@ on:
 jobs:
   retrain:
     runs-on: self-hosted
+    
+    # FIX TERPENTING: Override HOME untuk SEMUA actions
+    env:
+      HOME: ${{ github.workspace }}
 
     steps:
       - uses: actions/checkout@v4
 
-      - name: Override HOME before ANYTHING
+      # Debug untuk memastikan HOME benar
+      - name: Debug HOME
         run: |
-          echo "HOME=$PWD" >> $GITHUB_ENV
-          echo "HOME changed to workspace: $PWD"
-
-      - name: Verify HOME
-        run: |
-          echo "HOME is now $HOME"
+          echo "HOME is: $HOME"
+          echo "Workspace: $GITHUB_WORKSPACE"
           ls -la
 
       - uses: actions/setup-python@v4
         with:
-          python-version: "3.11.4"
+          python-version: "3.11"
 
       - name: Install dependencies
         run: |
