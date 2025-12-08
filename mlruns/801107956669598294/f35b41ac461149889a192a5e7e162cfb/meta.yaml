@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/putrorohmawan/Downloads/mlops-github-runner-iris/mlruns/801107956669598294/f35b41ac461149889a192a5e7e162cfb/artifacts
+end_time: 1765160988619
+entry_point_name: ''
+experiment_id: '801107956669598294'
+lifecycle_stage: active
+run_id: f35b41ac461149889a192a5e7e162cfb
+run_name: vaunted-wren-749
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1765160985780
+status: 3
+tags: []
+user_id: putrorohmawan
