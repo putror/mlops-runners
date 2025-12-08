@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/putrorohmawan/Downloads/mlops-github-runner-iris/mlruns/801107956669598294/4a29d7d8f8fa476ba90ce91b77eb261e/artifacts
+end_time: 1765177825219
+entry_point_name: ''
+experiment_id: '801107956669598294'
+lifecycle_stage: active
+run_id: 4a29d7d8f8fa476ba90ce91b77eb261e
+run_name: gifted-dolphin-659
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1765177820264
+status: 3
+tags: []
+user_id: putrorohmawan
