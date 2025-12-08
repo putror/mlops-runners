@@ -1,0 +1,22 @@
+artifact_path: file:///Users/putrorohmawan/Downloads/mlops-github-runner-iris/mlruns/801107956669598294/models/m-50898dee4c704e04a2b61f1e6bdecb58/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.11.4
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+mlflow_version: 3.7.0
+model_id: m-50898dee4c704e04a2b61f1e6bdecb58
+model_size_bytes: 75312
+model_uuid: m-50898dee4c704e04a2b61f1e6bdecb58
+prompts: null
+run_id: a9addae1b37643a795246b36b71f44c3
+utc_time_created: '2025-12-08 01:45:08.757505'

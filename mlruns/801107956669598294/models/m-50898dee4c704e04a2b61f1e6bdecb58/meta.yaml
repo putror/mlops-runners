@@ -1,0 +1,10 @@
+artifact_location: file:///Users/putrorohmawan/Downloads/mlops-github-runner-iris/mlruns/801107956669598294/models/m-50898dee4c704e04a2b61f1e6bdecb58/artifacts
+creation_timestamp: 1765158308750
+experiment_id: '801107956669598294'
+last_updated_timestamp: 1765158311907
+model_id: m-50898dee4c704e04a2b61f1e6bdecb58
+model_type: null
+name: model
+source_run_id: a9addae1b37643a795246b36b71f44c3
+status: 2
+status_message: null
