@@ -12,12 +12,19 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Override HOME before ANYTHING
+        run: |
+          echo "HOME=$PWD" >> $GITHUB_ENV
+          echo "HOME changed to workspace: $PWD"
+
+      - name: Verify HOME
+        run: |
+          echo "HOME is now $HOME"
+          ls -la
+
       - uses: actions/setup-python@v4
         with:
           python-version: "3.11"
-
-      - name: Fix HOME directory (macOS runner)
-        run: echo "HOME=$PWD" >> $GITHUB_ENV
 
       - name: Install dependencies
         run: |
