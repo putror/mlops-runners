@@ -16,9 +16,13 @@ jobs:
         with:
           python-version: "3.11"
 
+      - name: Fix HOME directory (macOS runner)
+        run: echo "HOME=$PWD" >> $GITHUB_ENV
+
       - name: Install dependencies
         run: |
-          pip install -r requirements.txt
+          pip install --no-cache-dir -r requirements.txt
 
       - name: Train model
         run: python train.py
+
