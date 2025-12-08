@@ -18,7 +18,7 @@ jobs:
 
       - name: Install dependencies
         run: |
-          pip install -r /Users/putrorohmawan/Downloads/mlops-github-runner-iris/requirements.txt
+          pip install -r requirements.txt
 
       - name: Train model
-        run: python /Users/putrorohmawan/Downloads/mlops-github-runner-iris/train.py
+        run: python train.py
