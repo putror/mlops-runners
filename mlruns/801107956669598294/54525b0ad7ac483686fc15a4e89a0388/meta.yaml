@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/putrorohmawan/Downloads/mlops-github-runner-iris/mlruns/801107956669598294/54525b0ad7ac483686fc15a4e89a0388/artifacts
+end_time: 1765169566158
+entry_point_name: ''
+experiment_id: '801107956669598294'
+lifecycle_stage: active
+run_id: 54525b0ad7ac483686fc15a4e89a0388
+run_name: puzzled-koi-410
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1765169563088
+status: 3
+tags: []
+user_id: putrorohmawan
